@@ -1,11 +1,11 @@
 ---
 layout: page
-title: portfolios
+title: Creative
 dropdown: true
 children:
-  - title: bookshelf
-    permalink: /books/
+  - title: Art
+    permalink: /Art/
   - title: divider
-  - title: blog
-    permalink: /blog/
+  - title: Dance
+    permalink: /Dance/
 ---
